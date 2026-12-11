@@ -29,7 +29,7 @@ jobs:
         run: docker build -t todo-list:latest .
 
       - name: Run Trivy security scan
-        uses: aquasecurity/trivy-action@0.33.1
+        uses: aquasecurity/trivy-action@0.28.0
         with:
           image-ref: todo-list:latest
           format: table
