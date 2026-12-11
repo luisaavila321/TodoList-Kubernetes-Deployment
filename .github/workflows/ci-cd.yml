@@ -3,7 +3,7 @@ name: TodoList CI-CD Pipeline
 
 on:
   push:
-    branches: [main]
+    branches: [master]
   workflow_dispatch:
 
 permissions:
